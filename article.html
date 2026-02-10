@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Article - Evidence-Aware Biomedical Search Engine</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="dark-theme">
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <div class="brand-icon">
+                    <i class="fas fa-dna"></i>
+                </div>
+                <span class="brand-text">MedSearch AI</span>
+            </div>
+            <div class="nav-menu">
+                <a href="index.html#home" class="nav-link">
+                    <i class="fas fa-home"></i>
+                    Home
+                </a>
+                <a href="index.html#search" class="nav-link">
+                    <i class="fas fa-search"></i>
+                    Search
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="main-content" style="padding-top: 100px;">
+        <div class="article-page-container">
+            <div class="article-page-content">
+                <div class="article-page-header">
+                    <button class="article-back-button" onclick="window.history.back()">
+                        <i class="fas fa-arrow-left"></i> Back to Results
+                    </button>
+                    <h1 id="articlePageTitle" class="article-page-title"></h1>
+                    <div id="articlePageSource" class="article-page-source"></div>
+                </div>
+                
+                <div id="articlePageBody" class="article-page-body">
+                    <!-- Article content will be inserted here -->
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="article.js"></script>
+</body>
+</html>

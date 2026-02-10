@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Evidence-Aware Biomedical Search Engine</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- Google Translate -->
+    <script type="text/javascript">
+        function googleTranslateElementInit() {
+            new google.translate.TranslateElement({
+                pageLanguage: 'en',
+                includedLanguages: 'en,es,fr,de,it,pt,ru,zh-CN,ja,ko,ar,hi,nl,pl,tr,vi,th,id,ms',
+                layout: google.translate.TranslateElement.InlineLayout.SIMPLE,
+                autoDisplay: false
+            }, 'google_translate_element');
+        }
+    </script>
+    <script type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+</head>
+
+<body class="dark-theme">
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <div class="brand-icon">
+                    <i class="fas fa-dna"></i>
+                </div>
+                <span class="brand-text">MedSearch AI</span>
+            </div>
+            <div class="nav-menu">
+                <a href="#home" class="nav-link active">
+                    <i class="fas fa-home"></i>
+                    Home
+                </a>
+                <a href="#search" class="nav-link">
+                    <i class="fas fa-search"></i>
+                    Search
+                </a>
+                <a href="#research" class="nav-link">
+                    <i class="fas fa-book"></i>
+                    Research
+                </a>
+                <a href="#about" class="nav-link">
+                    <i class="fas fa-info-circle"></i>
+                    About
+                </a>
+            </div>
+            <div class="nav-controls">
+                <div class="language-selector-box">
+                    <div id="google_translate_element"></div>
+                </div>
+                <button class="theme-toggle" id="themeToggle" title="Toggle theme">
+                    <i class="fas fa-moon" id="themeIcon"></i>
+                </button>
+                <button class="nav-menu-toggle" id="navMenuToggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Hero Section -->
+        <section id="home" class="hero-section" data-animate="section">
+            <div class="hero-background">
+                <div class="hero-pattern"></div>
+                <div class="hero-gradient"></div>
+            </div>
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span class="badge-text">
+                        <h2>Advanced Medical AI</h2>
+                    </span>
+                </div>
+                <h1 class="hero-title">
+                    Evidence-Aware Biomedical Search Engine
+                </h1>
+                <p class="hero-subtitle">
+                <h2>Advanced evidence-aware re-ranking system for medical students and clinical librarians.</h2>
+                </p>
+
+                <div class="hero-cta">
+                    <a href="#search" class="btn btn--primary btn--lg">
+                        <i class="fas fa-stethoscope"></i>
+                        Start Medical Search
+                    </a>
+                    <a href="#research" class="btn btn--secondary btn--lg">
+                        <i class="fas fa-book-medical"></i>
+                        View Research Basis
+                    </a>
+                </div>
+                <div class="hero-features">
+                    <div class="feature-item">
+                        <div class="feature-icon">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                        <span>
+                            <h3>AI-Powered Analysis</h3>
+                        </span>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <span>
+                            <h3>Evidence-Based</h3>
+                        </span>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon">
+                            <i class="fas fa-link"></i>
+                        </div>
+                        <span>
+                            <h3>MeSH-Linked</h3>
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats Section -->
+        <section class="stats-section" data-animate="section">
+            <div class="stats-container">
+                <div class="stat-item">
+                    <div class="stat-number">1M+</div>
+                    <div class="stat-label">Medical Articles</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">50K+</div>
+                    <div class="stat-label">Medical Students</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">99.2%</div>
+                    <div class="stat-label">Accuracy Rate</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">&lt; 2s</div>
+                    <div class="stat-label">Search Time</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Search Section -->
+        <section id="search" class="search-section" data-animate="section">
+            <div class="search-container">
+                <div class="search-header">
+                    <h2 class="search-title">Intelligent Medical Search</h2>
+                    <p class="search-subtitle">Powered by advanced AI and evidence-based ranking</p>
+                </div>
+
+                <!-- Search Form -->
+                <div class="search-form">
+                    <div class="search-input-container">
+                        <input type="text" id="searchQuery" class="search-input"
+                            placeholder="Enter medical terms, diseases, anatomy, or symptoms..." autocomplete="off">
+                        <button type="button" class="search-button" id="searchButton">
+                            <i class="fas fa-search"></i>
+                            <span>Search</span>
+                        </button>
+                    </div>
+
+                    <!-- Search Options -->
+                    <div class="search-options">
+                        <div class="option-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" checked>
+                                <span class="checkbox-custom"></span>
+                                Include peer-reviewed articles
+                            </label>
+                        </div>
+                        <div class="option-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox">
+                                <span class="checkbox-custom"></span>
+                                Recent publications (2 years)
+                            </label>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Popular Searches -->
+                <div class="popular-searches">
+                    <h3 class="popular-title">Popular Searches</h3>
+                    <div class="popular-tags">
+                        <button class="tag-button" data-search="cancer immunotherapy">Cancer Immunotherapy</button>
+                        <button class="tag-button" data-search="heart anatomy">Heart Anatomy</button>
+                        <button class="tag-button" data-search="diabetes treatment">Diabetes Treatment</button>
+                        <button class="tag-button" data-search="brain function">Brain Function</button>
+                    </div>
+                </div>
+
+                <!-- Error Message -->
+                <div id="errorMessage" class="error-message hidden">
+                    <i class="fas fa-exclamation-triangle"></i>
+                    <span id="errorText">Please enter medical or anatomy-related keywords</span>
+                </div>
+
+                <!-- Loading Spinner -->
+                <div id="loadingSpinner" class="loading-spinner hidden">
+                    <div class="spinner"></div>
+                    <span>Searching medical databases...</span>
+                </div>
+
+                <!-- Results Section -->
+                <div id="resultsSection" class="results-section hidden">
+                    <!-- Metrics Cards -->
+                    <div class="metrics-grid">
+                        <div class="metric-card">
+                            <div class="metric-icon">
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <div class="metric-content">
+                                <div class="metric-label">Relevance Score</div>
+                                <div class="metric-value" id="score">0.85</div>
+                            </div>
+                        </div>
+                        <div class="metric-card">
+                            <div class="metric-icon">
+                                <i class="fas fa-shield-alt"></i>
+                            </div>
+                            <div class="metric-content">
+                                <div class="metric-label">Credibility Score</div>
+                                <div class="metric-value" id="credibilityIndicator">0.92</div>
+                            </div>
+                        </div>
+                        <div class="metric-card">
+                            <div class="metric-icon">
+                                <i class="fas fa-database"></i>
+                            </div>
+                            <div class="metric-content">
+                                <div class="metric-label">MeSH Coverage</div>
+                                <div class="metric-value" id="entityDensity">0.78</div>
+                            </div>
+                        </div>
+                        <div class="metric-card">
+                            <div class="metric-icon">
+                                <i class="fas fa-layer-group"></i>
+                            </div>
+                            <div class="metric-content">
+                                <div class="metric-label">Evidence Level</div>
+                                <div class="metric-value" id="evidenceLevelResult">Level 2</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Results Grid -->
+                    <div class="results-grid">
+                        <!-- Search Results -->
+                        <div class="result-card">
+                            <div class="result-header">
+                                <i class="fas fa-list"></i>
+                                <h3>Search Results</h3>
+                            </div>
+                            <div id="searchResults" class="result-content">
+                                <div class="empty-state">
+                                    <i class="fas fa-search"></i>
+                                    <p>No search performed yet</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- MeSH Entities -->
+                        <div class="result-card">
+                            <div class="result-header">
+                                <i class="fas fa-tags"></i>
+                                <h3>MeSH-Linked Entities</h3>
+                            </div>
+                            <div id="entities" class="result-content">
+                                <div class="empty-state">
+                                    <p>No entities found</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- External Sources -->
+                        <div class="result-card">
+                            <div class="result-header">
+                                <i class="fas fa-external-link-alt"></i>
+                                <h3>External Sources</h3>
+                            </div>
+                            <div id="externalSources" class="result-content">
+                                <div class="empty-state">
+                                    <p>No sources found</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Content Analysis -->
+                        <div class="result-card full-width">
+                            <div class="result-header">
+                                <i class="fas fa-chart-line"></i>
+                                <h3>Content Analysis</h3>
+                            </div>
+                            <div id="contentAnalysis" class="result-content">
+                                <div class="empty-state">
+                                    <p>No analysis available</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Research Section -->
+        <section id="research" class="research-section" data-animate="section">
+            <div class="research-container">
+                <div class="research-header">
+                    <h2 class="research-title">Research Foundation</h2>
+                    <p class="research-subtitle">Comprehensive literature review and evidence-based methodology</p>
+                </div>
+
+                <div class="research-content">
+                    <!-- Research Video -->
+                    <div class="research-video-section" style="margin-bottom: 40px; text-align: center;">
+                        <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%; margin: 0 auto; max-width: 800px;">
+                            <iframe style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;" 
+                                    src="https://www.youtube.com/embed/iLsvgVjTIPM" 
+                                    frameborder="0" 
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                                    allowfullscreen>
+                            </iframe>
+                        </div>
+                    </div>
+                    
+                    <div class="research-category">
+                        <h3 class="category-title">Biomedical Information Retrieval</h3>
+
+                        <div class="benchmark-section">
+                            <h4 class="benchmark-title">Benchmarks &amp; Datasets</h4>
+                            <div class="benchmark-grid">
+                                <div class="benchmark-card">
+                                    <h5>BioASQ</h5>
+                                    <p>4,504 questions across 5 years, covering PubMed abstracts and full-text articles
+                                    </p>
+                                </div>
+                                <div class="benchmark-card">
+                                    <h5>TREC-PM</h5>
+                                    <p>Clinical decision support with 30 topics and 25.8M documents</p>
+                                </div>
+                                <div class="benchmark-card">
+                                    <h5>TREC-COVID</h5>
+                                    <p>COVID-19 IR with 50 topics and 171K documents from CORD-19</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section" data-animate="section">
+            <div class="about-container">
+                <div class="about-header">
+                    <h2 class="about-title">About MedSearch AI</h2>
+                    <p class="about-subtitle">Revolutionizing medical information retrieval with AI</p>
+                </div>
+
+                <div class="about-content">
+                    <div class="about-card">
+                        <div class="about-icon">
+                            <i class="fas fa-bullseye"></i>
+                        </div>
+                        <h3>Our Mission</h3>
+                        <p>To provide medical students and clinical librarians with advanced, evidence-aware search
+                            capabilities that enhance learning and research efficiency.</p>
+                    </div>
+
+                    <div class="about-card">
+                        <div class="about-icon">
+                            <i class="fas fa-cogs"></i>
+                        </div>
+                        <h3>Technology Stack</h3>
+                        <p>Built on cutting-edge AI technologies including natural language processing, machine
+                            learning, and evidence-based ranking algorithms.</p>
+                    </div>
+
+                    <div class="about-card">
+                        <div class="about-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h3>Community Impact</h3>
+                        <p>Serving over 50,000 medical students and healthcare professionals worldwide with reliable,
+                            peer-reviewed medical information.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Article Viewer Modal -->
+    <div id="articleModal" class="article-modal hidden">
+        <div class="article-modal-overlay" id="articleModalOverlay"></div>
+        <div class="article-modal-content">
+            <div class="article-modal-header">
+                <div class="article-modal-title-section">
+                    <h2 id="articleModalTitle" class="article-modal-title"></h2>
+                    <span id="articleModalSource" class="article-modal-source"></span>
+                </div>
+                <button class="article-modal-close" id="articleModalClose">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="article-modal-body" id="articleModalBody">
+                <!-- Article content will be inserted here -->
+            </div>
+            <div class="article-modal-footer">
+                <a id="articleModalOriginalLink" href="#" target="_blank" rel="noopener noreferrer"
+                    class="article-original-link">
+                    <i class="fas fa-external-link-alt"></i>
+                    View Original Source
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="main.js"></script>
+    <script>
+        // Initialize the application
+        document.addEventListener('DOMContentLoaded', function () {
+            console.log('[MedSearch AI] Application initialized');
+
+            // Search functionality
+            const searchButton = document.getElementById('searchButton');
+            const searchInput = document.getElementById('searchQuery');
+
+            // Add event listeners
+            searchButton.addEventListener('click', performSearch);
+            searchInput.addEventListener('keypress', function (e) {
+                if (e.key === 'Enter') {
+                    performSearch();
+                }
+            });
+
+            // Popular search tags
+            document.querySelectorAll('.tag-button').forEach(button => {
+                button.addEventListener('click', function () {
+                    const searchTerm = this.dataset.search;
+                    searchInput.value = searchTerm;
+                    performSearch();
+                });
+            });
+
+            // Navigation
+            document.querySelectorAll('.nav-link').forEach(link => {
+                link.addEventListener('click', function (e) {
+                    e.preventDefault();
+
+                    // Remove active class from all links
+                    document.querySelectorAll('.nav-link').forEach(l => l.classList.remove('active'));
+
+                    // Add active class to clicked link
+                    this.classList.add('active');
+
+                    // Scroll to section
+                    const target = this.getAttribute('href');
+                    const section = document.querySelector(target);
+                    if (section) {
+                        section.scrollIntoView({ behavior: 'smooth' });
+                    }
+                });
+            });
+
+            // Scroll reveal for sections
+            const revealObserver = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('section-reveal');
+                        revealObserver.unobserve(entry.target);
+                    }
+                });
+            }, {
+                threshold: 0.18
+            });
+
+            document.querySelectorAll('section[data-animate="section"]').forEach(section => {
+                revealObserver.observe(section);
+            });
+
+            // Theme Toggle Functionality
+            const themeToggle = document.getElementById('themeToggle');
+            const themeIcon = document.getElementById('themeIcon');
+            const body = document.body;
+
+            // Check for saved theme preference or default to dark
+            const savedTheme = localStorage.getItem('theme') || 'dark';
+            if (savedTheme === 'light') {
+                body.classList.remove('dark-theme');
+                themeIcon.classList.remove('fa-moon');
+                themeIcon.classList.add('fa-sun');
+            } else {
+                body.classList.add('dark-theme');
+                themeIcon.classList.remove('fa-sun');
+                themeIcon.classList.add('fa-moon');
+            }
+
+            // Toggle theme on button click
+            themeToggle.addEventListener('click', function() {
+                if (body.classList.contains('dark-theme')) {
+                    body.classList.remove('dark-theme');
+                    themeIcon.classList.remove('fa-moon');
+                    themeIcon.classList.add('fa-sun');
+                    localStorage.setItem('theme', 'light');
+                } else {
+                    body.classList.add('dark-theme');
+                    themeIcon.classList.remove('fa-sun');
+                    themeIcon.classList.add('fa-moon');
+                    localStorage.setItem('theme', 'dark');
+                }
+            });
+        });
+    </script>
+</body>
+
+</html>

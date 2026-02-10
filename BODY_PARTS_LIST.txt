@@ -1,0 +1,32 @@
+MAJOR ORGANS:
+brain, heart, lungs, liver, kidneys, stomach, pancreas, spleen, gallbladder, bladder, intestines, colon, rectum, esophagus, trachea, larynx, pharynx, thyroid, adrenals, ovaries, testes, prostate, uterus, fallopian tubes, cervix, vagina, penis, scrotum, mammary glands, lymph nodes, tonsils, appendix, diaphragm, pituitary, hypothalamus, pineal gland, thymus, parathyroid, medulla, cerebellum, brainstem, spine
+
+BODY SYSTEMS:
+cardiovascular, circulatory system, respiratory system, digestive system, nervous system, muscular system, skeletal system, endocrine system, immune system, lymphatic system, urinary system, reproductive system, integumentary system, musculoskeletal system, central nervous system, peripheral nervous system
+
+HEART & CARDIOVASCULAR:
+heart, cardiac, cardiovascular, myocardial, coronary, arteries, veins, aorta, carotid, vena cava, jugular, pulmonary artery, pulmonary veins, coronary arteries, cardiac muscle
+
+BRAIN & NERVOUS SYSTEM:
+brain, cerebral, neurological, cerebellum, brainstem, spinal cord, neurons, nerves, cranial nerves, spinal nerves, thalamus, hypothalamus, midbrain, pons, medulla oblongata, meninges
+
+LUNGS & RESPIRATORY:
+lungs, lung, pulmonary, respiratory, bronchial, chest, thoracic, trachea, bronchi, alveoli, pleura, diaphragm, pharynx, larynx, nasal cavity, sinuses
+
+DIGESTIVE SYSTEM:
+liver, hepatic, digestive, stomach, gastric, intestinal, colon, pancreas, abdomen, esophagus, duodenum, spleen, gallbladder, gi tract, small intestine, large intestine, rectum, anus
+
+KIDNEYS & URINARY:
+kidneys, kidney, renal, urinary, bladder, nephron, ureter, urethra
+
+BONES & MUSCULOSKELETAL:
+bone, bones, skeletal, muscle, muscles, joint, joints, spine, vertebrae, skull, pelvis, femur, tibia, fibula, humerus, radius, ulna, patella, ribs, sternum, cartilage, ligaments, tendons, fracture, arthritis
+
+EYES:
+eye, eyes, vision, retina, cornea, cataract, glaucoma
+
+EARS:
+ear, ears, hearing, auditory
+
+CONDITIONS & DISEASES:
+heart attack, myocardial infarction, stroke, cancer, diabetes, hypertension, alzheimer, parkinson, asthma, arthritis, depression, anxiety, pneumonia, tuberculosis, hepatitis, covid-19, influenza, obesity, osteoporosis, tumor, infection, inflammation

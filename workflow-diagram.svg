@@ -1,0 +1,120 @@
+<svg width="1200" height="900" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="headerGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#2563eb;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1e40af;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="processGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#3b82f6;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#2563eb;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="analysisGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#10b981;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#059669;stop-opacity:1" />
+    </linearGradient>
+    <filter id="shadow">
+      <feDropShadow dx="2" dy="2" stdDeviation="3" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+  
+  <!-- Title -->
+  <text x="600" y="40" font-family="Arial, sans-serif" font-size="28" font-weight="bold" text-anchor="middle" fill="#1e293b">
+    Functional Workflow: Evidence-Aware Biomedical Search Engine
+  </text>
+  
+  <!-- Step 1: User Input -->
+  <rect x="500" y="70" width="200" height="60" rx="10" fill="url(#headerGrad)" filter="url(#shadow)"/>
+  <text x="600" y="95" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="white">STEP 1</text>
+  <text x="600" y="115" font-family="Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="white">User Query Input</text>
+  
+  <!-- Arrow down -->
+  <path d="M 600 130 L 600 160" stroke="#64748b" stroke-width="3" fill="none" marker-end="url(#arrowhead)"/>
+  
+  <!-- Step 2: Query Validation -->
+  <rect x="500" y="160" width="200" height="60" rx="10" fill="url(#processGrad)" filter="url(#shadow)"/>
+  <text x="600" y="185" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="white">STEP 2</text>
+  <text x="600" y="205" font-family="Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="white">Query Validation</text>
+  <text x="600" y="220" font-family="Arial, sans-serif" font-size="12" text-anchor="middle" fill="white">Medical/Anatomy Check</text>
+  
+  <!-- Arrow down -->
+  <path d="M 600 220 L 600 250" stroke="#64748b" stroke-width="3" fill="none" marker-end="url(#arrowhead)"/>
+  
+  <!-- Step 3: Multi-Source Search (Parallel) -->
+  <rect x="450" y="250" width="300" height="60" rx="10" fill="url(#processGrad)" filter="url(#shadow)"/>
+  <text x="600" y="275" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="white">STEP 3</text>
+  <text x="600" y="295" font-family="Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="white">Parallel Multi-Source Search</text>
+  
+  <!-- Arrow down -->
+  <path d="M 600 310 L 600 340" stroke="#64748b" stroke-width="3" fill="none" marker-end="url(#arrowhead)"/>
+  
+  <!-- Three search sources -->
+  <rect x="200" y="350" width="180" height="80" rx="10" fill="#ef4444" filter="url(#shadow)"/>
+  <text x="290" y="375" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="white">PubMed</text>
+  <text x="290" y="395" font-family="Arial, sans-serif" font-size="12" text-anchor="middle" fill="white">Peer-reviewed</text>
+  <text x="290" y="410" font-family="Arial, sans-serif" font-size="12" text-anchor="middle" fill="white">Articles</text>
+  
+  <rect x="410" y="350" width="180" height="80" rx="10" fill="#f59e0b" filter="url(#shadow)"/>
+  <text x="500" y="375" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="white">Wikipedia</text>
+  <text x="500" y="395" font-family="Arial, sans-serif" font-size="12" text-anchor="middle" fill="white">Medical</text>
+  <text x="500" y="410" font-family="Arial, sans-serif" font-size="12" text-anchor="middle" fill="white">Encyclopedia</text>
+  
+  <rect x="620" y="350" width="180" height="80" rx="10" fill="#8b5cf6" filter="url(#shadow)"/>
+  <text x="710" y="375" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="white">MedlinePlus</text>
+  <text x="710" y="395" font-family="Arial, sans-serif" font-size="12" text-anchor="middle" fill="white">Patient</text>
+  <text x="710" y="410" font-family="Arial, sans-serif" font-size="12" text-anchor="middle" fill="white">Information</text>
+  
+  <!-- Arrows from sources to aggregation -->
+  <path d="M 290 430 L 290 480 L 400 480" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#arrowhead)"/>
+  <path d="M 500 430 L 500 480" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#arrowhead)"/>
+  <path d="M 710 430 L 710 480 L 600 480" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#arrowhead)"/>
+  
+  <!-- Step 4: Results Aggregation -->
+  <rect x="450" y="480" width="300" height="60" rx="10" fill="url(#processGrad)" filter="url(#shadow)"/>
+  <text x="600" y="505" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="white">STEP 4</text>
+  <text x="600" y="525" font-family="Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="white">Results Collection &amp; Aggregation</text>
+  
+  <!-- Arrow down -->
+  <path d="M 600 540 L 600 570" stroke="#64748b" stroke-width="3" fill="none" marker-end="url(#arrowhead)"/>
+  
+  <!-- Step 5: Data Mining & Analysis -->
+  <rect x="400" y="570" width="400" height="80" rx="10" fill="url(#analysisGrad)" filter="url(#shadow)"/>
+  <text x="600" y="595" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="white">STEP 5</text>
+  <text x="600" y="615" font-family="Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="white">Data Mining &amp; Analysis</text>
+  
+  <!-- Analysis components -->
+  <rect x="420" y="625" width="160" height="20" rx="5" fill="#34d399" opacity="0.8"/>
+  <text x="500" y="638" font-family="Arial, sans-serif" font-size="11" text-anchor="middle" fill="white">MeSH Entity Extraction</text>
+  
+  <rect x="600" y="625" width="160" height="20" rx="5" fill="#34d399" opacity="0.8"/>
+  <text x="680" y="638" font-family="Arial, sans-serif" font-size="11" text-anchor="middle" fill="white">Relevance Scoring</text>
+  
+  <rect x="420" y="650" width="160" height="20" rx="5" fill="#34d399" opacity="0.8"/>
+  <text x="500" y="663" font-family="Arial, sans-serif" font-size="11" text-anchor="middle" fill="white">Credibility Assessment</text>
+  
+  <rect x="600" y="650" width="160" height="20" rx="5" fill="#34d399" opacity="0.8"/>
+  <text x="680" y="663" font-family="Arial, sans-serif" font-size="11" text-anchor="middle" fill="white">Evidence Level Classification</text>
+  
+  <!-- Arrow down -->
+  <path d="M 600 650 L 600 680" stroke="#64748b" stroke-width="3" fill="none" marker-end="url(#arrowhead)"/>
+  
+  <!-- Step 6: Re-ranking -->
+  <rect x="450" y="680" width="300" height="60" rx="10" fill="url(#analysisGrad)" filter="url(#shadow)"/>
+  <text x="600" y="705" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="white">STEP 6</text>
+  <text x="600" y="725" font-family="Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="white">Evidence-Aware Re-ranking</text>
+  
+  <!-- Arrow down -->
+  <path d="M 600 740 L 600 770" stroke="#64748b" stroke-width="3" fill="none" marker-end="url(#arrowhead)"/>
+  
+  <!-- Step 7: Results Display -->
+  <rect x="400" y="770" width="400" height="60" rx="10" fill="#6366f1" filter="url(#shadow)"/>
+  <text x="600" y="795" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="white">STEP 7</text>
+  <text x="600" y="815" font-family="Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="white">Ranked Results Display</text>
+  <text x="600" y="830" font-family="Arial, sans-serif" font-size="12" text-anchor="middle" fill="white">Metrics | Search Results | Entities | External Sources | Content Analysis</text>
+  
+  <!-- Arrow marker definition -->
+  <defs>
+    <marker id="arrowhead" markerWidth="10" markerHeight="10" refX="5" refY="3" orient="auto">
+      <polygon points="0 0, 10 3, 0 6" fill="#64748b"/>
+    </marker>
+  </defs>
+</svg>
